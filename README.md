@@ -84,6 +84,8 @@ pwsh -File scripts/run_complete_pdf_pipeline_with_mutex.ps1
 ## Lisensi
 
 Terjemahan buku diperlakukan secara konservatif sebagai CC BY-NC-SA 3.0 karena metadata resmi dan prakata tidak
-konsisten. Pendamping dan laboratorium epsilon-delta adalah komponen terpisah berlisensi CC BY 4.0. Perangkat lunak,
+konsisten. Panduan pendamping yang mengadaptasi soal dan kegiatan buku juga berlisensi CC BY-NC-SA 3.0. Bagian lain yang
+dibuat untuk edisi ini (pengantar pendamping, uji penguasaan, diagnostik kesalahan, modul pelengkap, laboratorium
+epsilon-delta, ikon, dan skrip) dihasilkan oleh AI dan didedikasikan ke domain publik dengan CC0 1.0. Perangkat lunak,
 XSLT, font, dan gambar dengan pemberitahuan sendiri mempertahankan hak masing-masing. Lihat [LICENSES.md](LICENSES.md)
 dan [companion/RIGHTS.md](companion/RIGHTS.md).

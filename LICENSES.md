@@ -22,22 +22,38 @@ Changes include Bahasa Indonesia translation, ledgered source repairs,
 accessibility descriptions, reader-localization and reflow work, and modular
 provenance metadata. No endorsement is claimed.
 
-## Original self-study companions
+The translation and the other changes were produced by AI (OpenAI Codex
+gpt-5.6-sol at reasoning effort ultra). Where any right of ours in them exists,
+it is dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); this does not
+change the licence of the translated text, which as an adaptation of
+Schlicker's work is distributed under CC BY-NC-SA 3.0.
 
-The new companion expression in `companion/chapter_*_self_study.ptx` and its
-included guide/mastery fragments is licensed separately under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It supplies staged
-hints, answers, complete solutions or rubrics, mastery checks, and diagnostics.
-It is not upstream Schlicker/GVSU prose and does not reproduce Petrunin
-expression. See `companion/RIGHTS.md`.
+## Self-study companions, completion modules, lab and icon
 
-The independently authored, dependency-free Chapter 6 epsilon-delta lab at
-`assets/o003-epsilon-delta-lab.html` is also licensed under CC BY 4.0. It
-replaces an unarchived external interactive dependency; it is not a copy of or
-claim to rights in the upstream GeoGebra object.
+The guides of the self-study companion (the exercise, source-task and activity
+guides and checkpoints: `companion/chapter_*_exercise_guides*.ptx`,
+`companion/chapter_*_source_guides*.ptx`, `companion/chapter_05_intro_guides.ptx`,
+`companion/chapter_05_point_set_guides.ptx`, and the checkpoint and guide
+sections of the Chapter 1-4 files `companion/chapter_0[1-4]_*_self_study.ptx`)
+restate or quote Steven Schlicker's exercises and activities and give the
+hints, answers, solutions and rubrics written for them. They adapt his text and
+are distributed under its licence,
+[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), with the
+attribution above.
 
-The original reader icon at `assets/o003-favicon.svg` is likewise licensed
-under CC BY 4.0. It is an edition-interface asset, not an upstream GVSU figure.
+The rest of the companion was produced by AI (OpenAI Codex gpt-5.6-sol at
+reasoning effort ultra) for this edition: the chapter introductions of
+`companion/chapter_*_self_study.ptx`, the mastery checks and error diagnostics,
+the completion modules in `completion/`, the dependency-free Chapter 6
+epsilon-delta lab at `assets/o003-epsilon-delta-lab.html`, and the reader icon
+at `assets/o003-favicon.svg`. These are new problems, explanations and
+interfaces. Where any right in them, or in the guides' own hints and solutions,
+exists, it is dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lab replaces
+an unarchived external interactive dependency; it is not a copy of, or a claim
+to rights in, the upstream GeoGebra object. Nothing in the companion reproduces
+expression from Anton Petrunin's work. See `companion/RIGHTS.md`.
 
 ## Software, transformations, fonts, and images
 
@@ -48,3 +64,8 @@ Images and other separately noticed assets retain their component-level
 provenance and rights. The complete-edition workflow still requires a final
 figure-provenance and offline-runtime closure; this bounded publication does
 not imply that those future gates are already complete.
+
+Repository-authored files under `scripts/` were produced by AI. Where any right
+in them exists, it is dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), unless a file
+itself states otherwise.
